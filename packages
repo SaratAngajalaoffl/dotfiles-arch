@@ -80,6 +80,10 @@ qt6ct
 qt5-wayland
 qt6-wayland
 
+# --- nextcloud mount (systemd/rclone-nextcloud.service) ---
+rclone
+fuse3
+
 # --- secrets (libsecret backs every .secrets lookup) ---
 libsecret
 gnome-keyring
